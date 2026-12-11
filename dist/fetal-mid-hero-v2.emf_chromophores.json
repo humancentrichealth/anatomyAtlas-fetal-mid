@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "fetus_in_utero",
+  "tissue_profile": "developmental",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6464,
+      0.553,
+      0.4661
+    ],
+    "p10_srgb": [
+      0.4,
+      0.3059,
+      0.2314
+    ],
+    "p90_srgb": [
+      0.8667,
+      0.7922,
+      0.702
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.2258,
+    "deoxyhemoglobin_fraction": 0.0436,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0573,
+    "melanin_lipofuscin_fraction": 0.1238,
+    "water_collagen_scattering_fraction": 0.4463
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

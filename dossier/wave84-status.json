@@ -1,0 +1,9 @@
+{
+  "job": "FETAL-MID",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The mid-gestation cardiopulmonary chart illustrates modeled ductus arteriosus, foramen ovale and umbilical circulation across the nominated reference ages.",
+  "openScope": "Measured hemodynamics, individual variation and clinical transition modelling remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave65\\fetal-mid-late-shunts-r2"
+}

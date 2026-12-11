@@ -1,0 +1,1136 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "FETAL-MID",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2",
+  "producer": "w65-p5-fetal-mid-late-shunts",
+  "candidateRun": "canonical",
+  "memberKey": "outputs/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.10d",
+  "reopenMatch": true,
+  "observations": [
+    "The native main asset represents a schematic GA27 anatomy crop in a GA20 through GA36 human evidence window. GA20 and GA36 standalone native casts show only the modeled reference aperture scaling.",
+    "Three native source-bound lumen picks select the continuous interatrial throat, left-sided ductal arch and intrahepatic venous conduit. The native cuts use the same signed wall frame.",
+    "The septum primum relief is integrated into the atrial septal wall. A thinner movable leaflet, realistic leaflet compliance and opening timing remain outside scope.",
+    "Pulmonary trunk, left pulmonary, isthmic/descending and hepatic portal segments have connected native branches within the crop. The vessel ROI ends are capped at modeled boundaries. Ventricular connection to the great-vessel crop and caval connection to the right atrium are outside the model.",
+    "No blood-flow rate or direction derives from static geometry. Reference route relations and Doppler citations are part of the N3.",
+    "Modeled route isolation is audited on each conduitÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s named native field. The shared physical wall mesh is byte-identical across leaves. The verification report also records coarse-grid behavior outside each fieldÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s named conduit."
+  ],
+  "identity": {
+    "sha256": "bbcb319efdda920366973295a9047788a359b5bf4062ea737075a3219da0dd78",
+    "archetype_entity_id": "9108b3d134eca001f9b67b3c45414800",
+    "bytes": 971200,
+    "typed": {
+      "0x304": 1,
+      "0x305": 4,
+      "0x306": 1,
+      "0x307": 1
+    },
+    "section_types": {
+      "0x01": 140176,
+      "0x07": 154,
+      "0x08": 6792,
+      "0x0f": 448,
+      "0x10": 608,
+      "0x12": 64,
+      "0x18": 822592
+    },
+    "has_sdfb": true,
+    "has_holo": true,
+    "has_cbld": true,
+    "has_aref": false,
+    "has_iovr": false,
+    "has_inst": false,
+    "has_skl2": true,
+    "holo_magic": "HOLO",
+    "sdfb_magic": "SDFB",
+    "cbld_magic": "CBLD",
+    "inline_mesh": true,
+    "mesh_vertex_count": 7796,
+    "mesh_triangle_count": 15560
+  },
+  "sections": [
+    {
+      "key": "oblique-foramen-ovale-septal-throat",
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/oblique-foramen-ovale-septal-throat.json",
+      "displayLabel": "Oblique foramen ovale plane at the interatrial septal throat",
+      "plane_abcd": [
+        0.99756405,
+        0.0,
+        0.069756474,
+        0.0
+      ],
+      "offsetM": 0,
+      "angleDegrees": 86,
+      "reason": "Rule 9a: four-chamber plane includes ventricular lumens; a 4-degree rotation from sagittal isolates the interatrial throat.",
+      "rosterSection": "four-chamber-foramen-ovale",
+      "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#foramen-ovale-interatrial-shunt-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/foramen-ovale-interatrial-shunt-lumen.10d",
+        "sha256": "e670babe7a78d9ff6955cd55ca44e2bf977a4c947911000da1c8c5c3ef3ac0a9",
+        "bytes": 966720
+      },
+      "sourceShaBound": true,
+      "wall_triangles": 27704,
+      "lumen_triangles": 752,
+      "lumenPicks": [
+        {
+          "first_index": 338577,
+          "index_count": 2256,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#foramen-ovale-interatrial-shunt-lumen",
+          "semantic_id_hex": "0712c437fcefbf11",
+          "surface_region": 2
+        }
+      ],
+      "pass": true
+    },
+    {
+      "key": "offset-sagittal-ductus-arteriosus-arch",
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/offset-sagittal-ductus-arteriosus-arch.json",
+      "displayLabel": "Offset sagittal ductal arch and aortic junction",
+      "plane_abcd": [
+        1.0,
+        0.0,
+        0.0,
+        -0.026
+      ],
+      "offsetM": -0.026,
+      "angleDegrees": 0,
+      "reason": "Rule 9a: the nominal arch sagittal plane cuts disconnected proximal trunk and ductal contours; translation by 1 mm isolates one continuous ductal contour.",
+      "rosterSection": "sagittal-ductus-arteriosus-arch",
+      "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-arteriosus-aortopulmonary-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/ductus-arteriosus-aortopulmonary-lumen.10d",
+        "sha256": "05db486c7d93c547b74b9ff82192f15167dfe07d6bdc6cf10f4bf2af47244b99",
+        "bytes": 639552
+      },
+      "sourceShaBound": true,
+      "wall_triangles": 8858,
+      "lumen_triangles": 3708,
+      "lumenPicks": [
+        {
+          "first_index": 594570,
+          "index_count": 11124,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-arteriosus-aortopulmonary-lumen",
+          "semantic_id_hex": "05541a380394933d",
+          "surface_region": 2
+        }
+      ],
+      "pass": true
+    },
+    {
+      "key": "coronal-ductus-venosus",
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/coronal-ductus-venosus.json",
+      "displayLabel": "Coronal ductus venosus through the dorsal hepatic segment",
+      "plane_abcd": [
+        0.0,
+        0.0,
+        1.0,
+        0.022
+      ],
+      "offsetM": 0.022,
+      "angleDegrees": 0,
+      "reason": "Prescribed coronal orientation across the dorsal intrahepatic ductus.",
+      "rosterSection": "coronal-ductus-venosus",
+      "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-venosus-umbilical-conduit-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/ductus-venosus-umbilical-conduit-lumen.10d",
+        "sha256": "b22bfe312b9a2a04964f23cf99aed81814d4151cc9a8b668d479f18b47379f7c",
+        "bytes": 459840
+      },
+      "sourceShaBound": true,
+      "wall_triangles": 7054,
+      "lumen_triangles": 428,
+      "lumenPicks": [
+        {
+          "first_index": 70140,
+          "index_count": 1284,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-venosus-umbilical-conduit-lumen",
+          "semantic_id_hex": "023451d203585746",
+          "surface_region": 2
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "cavityIriGate": {
+    "primary10dFullIris": {
+      "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#foramen-ovale-interatrial-shunt-lumen": true,
+      "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-arteriosus-aortopulmonary-lumen": true,
+      "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-venosus-umbilical-conduit-lumen": true
+    },
+    "primarySkl2Children": {
+      "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#foramen-ovale-interatrial-shunt-lumen": true,
+      "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-arteriosus-aortopulmonary-lumen": true,
+      "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-venosus-umbilical-conduit-lumen": true
+    },
+    "sections": [
+      {
+        "key": "oblique-foramen-ovale-septal-throat",
+        "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/oblique-foramen-ovale-septal-throat.json",
+        "displayLabel": "Oblique foramen ovale plane at the interatrial septal throat",
+        "plane_abcd": [
+          0.99756405,
+          0.0,
+          0.069756474,
+          0.0
+        ],
+        "offsetM": 0,
+        "angleDegrees": 86,
+        "reason": "Rule 9a: four-chamber plane includes ventricular lumens; a 4-degree rotation from sagittal isolates the interatrial throat.",
+        "rosterSection": "four-chamber-foramen-ovale",
+        "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#foramen-ovale-interatrial-shunt-lumen",
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/foramen-ovale-interatrial-shunt-lumen.10d",
+          "sha256": "e670babe7a78d9ff6955cd55ca44e2bf977a4c947911000da1c8c5c3ef3ac0a9",
+          "bytes": 966720
+        },
+        "sourceShaBound": true,
+        "wall_triangles": 27704,
+        "lumen_triangles": 752,
+        "lumenPicks": [
+          {
+            "first_index": 338577,
+            "index_count": 2256,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#foramen-ovale-interatrial-shunt-lumen",
+            "semantic_id_hex": "0712c437fcefbf11",
+            "surface_region": 2
+          }
+        ],
+        "pass": true
+      },
+      {
+        "key": "offset-sagittal-ductus-arteriosus-arch",
+        "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/offset-sagittal-ductus-arteriosus-arch.json",
+        "displayLabel": "Offset sagittal ductal arch and aortic junction",
+        "plane_abcd": [
+          1.0,
+          0.0,
+          0.0,
+          -0.026
+        ],
+        "offsetM": -0.026,
+        "angleDegrees": 0,
+        "reason": "Rule 9a: the nominal arch sagittal plane cuts disconnected proximal trunk and ductal contours; translation by 1 mm isolates one continuous ductal contour.",
+        "rosterSection": "sagittal-ductus-arteriosus-arch",
+        "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-arteriosus-aortopulmonary-lumen",
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/ductus-arteriosus-aortopulmonary-lumen.10d",
+          "sha256": "05db486c7d93c547b74b9ff82192f15167dfe07d6bdc6cf10f4bf2af47244b99",
+          "bytes": 639552
+        },
+        "sourceShaBound": true,
+        "wall_triangles": 8858,
+        "lumen_triangles": 3708,
+        "lumenPicks": [
+          {
+            "first_index": 594570,
+            "index_count": 11124,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-arteriosus-aortopulmonary-lumen",
+            "semantic_id_hex": "05541a380394933d",
+            "surface_region": 2
+          }
+        ],
+        "pass": true
+      },
+      {
+        "key": "coronal-ductus-venosus",
+        "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/coronal-ductus-venosus.json",
+        "displayLabel": "Coronal ductus venosus through the dorsal hepatic segment",
+        "plane_abcd": [
+          0.0,
+          0.0,
+          1.0,
+          0.022
+        ],
+        "offsetM": 0.022,
+        "angleDegrees": 0,
+        "reason": "Prescribed coronal orientation across the dorsal intrahepatic ductus.",
+        "rosterSection": "coronal-ductus-venosus",
+        "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-venosus-umbilical-conduit-lumen",
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/ductus-venosus-umbilical-conduit-lumen.10d",
+          "sha256": "b22bfe312b9a2a04964f23cf99aed81814d4151cc9a8b668d479f18b47379f7c",
+          "bytes": 459840
+        },
+        "sourceShaBound": true,
+        "wall_triangles": 7054,
+        "lumen_triangles": 428,
+        "lumenPicks": [
+          {
+            "first_index": 70140,
+            "index_count": 1284,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation:r2#ductus-venosus-umbilical-conduit-lumen",
+            "semantic_id_hex": "023451d203585746",
+            "surface_region": 2
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/author.py",
+      "sha256": "9de95673ffb5ae81aa5beb960c678b91dac916479d389662022ee20cbe0f1aaa",
+      "bytes": 64930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/shunts.py",
+      "sha256": "9467da4f656b819067631f4c2e13e72df97af49a27055e13baa4164ffdf7fa1d",
+      "bytes": 9439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/crossings.py",
+      "sha256": "9cbce8df4f527dc690a9fed2652d7fa653cd0d1bc14434cb78922c11351d415b",
+      "bytes": 5115
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.10d",
+      "sha256": "bbcb319efdda920366973295a9047788a359b5bf4062ea737075a3219da0dd78",
+      "bytes": 971200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.sdfb",
+      "sha256": "d72de182adb5690764a8de32771796e2af095d11e8d1b540fdc94a2b363ac060",
+      "bytes": 822592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.hmc",
+      "sha256": "66add102e65a654c0c1c917299c66e8b4b43b91f67cca160e7c13cc523cb7ea7",
+      "bytes": 13819114
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/strict/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.hmc",
+      "sha256": "66add102e65a654c0c1c917299c66e8b4b43b91f67cca160e7c13cc523cb7ea7",
+      "bytes": 13819114
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/semantic-parity.json",
+      "sha256": "8b3c854c11db8f30e0b949b09f80b176c4d6fdba74a9cb39da2c6752e08b63f3",
+      "bytes": 203192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/source-register.json",
+      "sha256": "fbe936f9eba58604782572a5f1386ac231a8b567d6cb67675b04e91928dc1322",
+      "bytes": 4051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/canonical-verify.log",
+      "sha256": "4654e22805835949a1cd4b88c8639ae405aa3665b64530ac0114e540a8c8b370",
+      "bytes": 6672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/verification.json",
+      "sha256": "97aa3ed15656d1a456833702969ed009231401d1cb821403f8f7fbd7247a436a",
+      "bytes": 66286
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/parameter-ledger.json",
+      "sha256": "c669c1810c6d922c1aad6623168d1b6f96133356369d25c220d0e7fa9a566217",
+      "bytes": 2207
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/validate.log",
+      "sha256": "26250b91012acb27b6eaca8489994585ae2532d15af2ed6c5fd26e3149d49495",
+      "bytes": 7338
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/source.vibe",
+      "sha256": "dd23b6bc82ef6e2b36a7b9afdcc222dd1659539c1cfb28251c361a2afe2d6358",
+      "bytes": 248154
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/element.n3",
+      "sha256": "5711a4006199484bfaff750f7b08067d82d1d92ebe33fc1215f6107275975d7e",
+      "bytes": 19815
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/element.q42",
+      "sha256": "764240f65c1227702b3867d1744a62bf88f53058921df968a41a4fd08cd98c0f",
+      "bytes": 11276
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.q42",
+      "sha256": "2ae95c9e80ca10e208841d7948fe433ab0b5a5c25bd33e38fe34bcfc96e67a5e",
+      "bytes": 11276
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/element.shacl.ttl",
+      "sha256": "5fbb122293e90f476a6eeb8c27ffac844c336fae5d086bdaa57697cacf13a821",
+      "bytes": 1534
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/element.shex",
+      "sha256": "cfbe47c7a346941170979764e2c1a14a806a251353c24712d71ff874670acd22",
+      "bytes": 482
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/partonomy-rules.n3",
+      "sha256": "bf7ef7dc84e39a0767d3fec1923dce92da6c6deaff7758d1ec3a4af0068b33ee",
+      "bytes": 654
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/rights/authorship.n3",
+      "sha256": "9bb850306cc67bffabcc190f90847af6d90185b6f33f87193eea0f2dd0ef3567",
+      "bytes": 638
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/manifest.q42.yaml",
+      "sha256": "7caa484989e357e3b80fe4a8715d81c8c067c5b1b38c128c4a4fdef23f3f276c",
+      "bytes": 4124
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/species.md",
+      "sha256": "d4c34d895eb40d535c2dd2c418444fe5c4e5e91dd699a516ebf7380cbd5a1dad",
+      "bytes": 2693
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "2282323318959e6c94e8edb92ccc096180f1ffd85cc117bf249c2a49f2c84799",
+      "bytes": 169083
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "3dbaf44f20d658021e3be86eea2c2b116ef23abbd736cc3f9b0ec9a9d6415c6b",
+      "bytes": 197191
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "f05b32697d2b99975247d2c27bffb437579bf254138a9ad7b0915ac66f1d2ed5",
+      "bytes": 138031
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/anatomy-preview.log",
+      "sha256": "e986f0b943c80cbec907e85262efca2fb0787039255dfcc5c8b60ae409a6b237",
+      "bytes": 145
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/aortopulmonary-cast-preview.log",
+      "sha256": "b60c05a47486930bebfa1dea7e265f2e0ae7b3e30f610722e6ca59c66091dd8d",
+      "bytes": 157
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/atrial-cast-preview.log",
+      "sha256": "d10708b0970b42580c748d2c8a5f3d8cf49be892af8fd8d0f776b4d36c36f99d",
+      "bytes": 149
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/probe-metrology.json",
+      "sha256": "216949ecbe605d5df60153f1dcf76bfa009bc2e92d6f21f6c1593bfb2237e1a2",
+      "bytes": 5314
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/produce.log",
+      "sha256": "c284d1e0c94725de60c07d7c92443d5eab950b9cc31c7543cbb960fdb56ad208",
+      "bytes": 356
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/producer-visual-observations.json",
+      "sha256": "c357faafa63260ec739ed5a5a0204f185a213ea499d9958aaa1bf81363a6f6ed",
+      "bytes": 2510
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/source-leaf.hmc",
+      "sha256": "3c7e6e65a283bcbfd62e4a33ad123943b554aca59869b775c02a947c816c53e3",
+      "bytes": 804683
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/source.vibe",
+      "sha256": "dd23b6bc82ef6e2b36a7b9afdcc222dd1659539c1cfb28251c361a2afe2d6358",
+      "bytes": 248154
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/umbilicocaval-cast-preview.log",
+      "sha256": "a20ed3b32abe0d0d4b6b94c193d88e13b77a074c72396be6b227d5d775d2b79f",
+      "bytes": 156
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/anatomy-preview/front-view-assumed.png",
+      "sha256": "2282323318959e6c94e8edb92ccc096180f1ffd85cc117bf249c2a49f2c84799",
+      "bytes": 169083
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/anatomy-preview/index.html",
+      "sha256": "508adfc6419d64f7399112e81303f229cb3dea5c9e992e4e72b324c037a04547",
+      "bytes": 694987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/anatomy-preview/review-receipt.json",
+      "sha256": "7432284e7271b061085dd2e7d07d96b6dc5874e6ef402a00be0e30d3c35dd594",
+      "bytes": 3761
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/anatomy-preview/side-view-assumed.png",
+      "sha256": "3dbaf44f20d658021e3be86eea2c2b116ef23abbd736cc3f9b0ec9a9d6415c6b",
+      "bytes": 197191
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/anatomy-preview/three-quarter-view-assumed.png",
+      "sha256": "f05b32697d2b99975247d2c27bffb437579bf254138a9ad7b0915ac66f1d2ed5",
+      "bytes": 138031
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/aortopulmonary-cast-preview/front-view-assumed.png",
+      "sha256": "6b8aa3e0c1b5902f75ad2141d4b25591d078738a32930e1d76684a62dc7f3ef7",
+      "bytes": 144293
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/aortopulmonary-cast-preview/index.html",
+      "sha256": "89dd4f7ffdd007d230f00fc4253b9f00a56f6fa2f7e7eb4933f4675bff1c9ee6",
+      "bytes": 702773
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/aortopulmonary-cast-preview/review-receipt.json",
+      "sha256": "2b3ede707b76b801214f196dc02b4e32d19d4126ad9fea97cba9ecbdca0d9eb2",
+      "bytes": 3764
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/aortopulmonary-cast-preview/side-view-assumed.png",
+      "sha256": "74cc63662ddfdb5db61ad9b9b27e99cea87494bf34ec6a438403e57beda471de",
+      "bytes": 197245
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/aortopulmonary-cast-preview/three-quarter-view-assumed.png",
+      "sha256": "7385a3a8c802f7bc88b5d9367271b10dae829224738e1be57c2494422e21de5c",
+      "bytes": 168577
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/atrial-cast-preview/front-view-assumed.png",
+      "sha256": "ad08d92b352759706f6f101dcf207f97106220985fa732d37df61a561509ab01",
+      "bytes": 349923
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/atrial-cast-preview/index.html",
+      "sha256": "1a1088fe582ba289dc7ad9e5d601f586a92dd1a5e9fe95f7d7be768c6ac2d60e",
+      "bytes": 1078560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/atrial-cast-preview/review-receipt.json",
+      "sha256": "5c817dccc672717d0a59582e47228234b94b5edabf088b072b2a74a116a0bc30",
+      "bytes": 3767
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/atrial-cast-preview/side-view-assumed.png",
+      "sha256": "967689beaa4b46bca3d0c8b1b4fb581374698b7c43de24946e572511a4ad770a",
+      "bytes": 184626
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/atrial-cast-preview/three-quarter-view-assumed.png",
+      "sha256": "d0dc3a7dbe8b3ef3a75c1e763459f2bfb4b3358c69e6fd289fd2b5373744721f",
+      "bytes": 257427
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/four-chamber-foramen-ovale-preview.log",
+      "sha256": "8e746c3284c8cbeaefadf79b8b2a30734ac270bb010289b03fe1ae456884837f",
+      "bytes": 173
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/sagittal-ductus-arteriosus-arch-preview.log",
+      "sha256": "ca7430cdcffba04d9bb4e42a0368b5010357c80b8f65260fc47cad7f99d0e30f",
+      "bytes": 178
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/anatomy.10d",
+      "sha256": "2bb9a764fb83fc6960f19ed8fd3d18cb3b0466a390ebdbd97333f81503f3a41b",
+      "bytes": 143104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/aortopulmonary-cast.10d",
+      "sha256": "78096066a6b3c25890d1cc0fb10b62e1ed3aeff9097e6cef2ec846fee14a44d9",
+      "bytes": 28736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/aortopulmonary-exterior.10d",
+      "sha256": "e1a2fbe580f4174c72b687345bffe9a8f60a703be9c69d23ded0d6e34f54967c",
+      "bytes": 28992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/atrial-cast.10d",
+      "sha256": "5ae20339c89b61866b0704ffaa54fa9044c748a82484e8e1fe2ef56944c20586",
+      "bytes": 22848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/four-chamber-cast.10d",
+      "sha256": "d398a6b4a574bf1a3cc1b8e7f8029ad4ec3785ad17141a2183f290d460e93646",
+      "bytes": 111296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/left-ventricular-cast.10d",
+      "sha256": "127c3890136dff549c05a5b5e6d74ffa3dbfe22febaddcf0120a00c0b3af70c1",
+      "bytes": 14272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/right-ventricular-cast.10d",
+      "sha256": "25c03fe02553998650bae3f54c8f4ba24c3cc31578c43c449c9169e95afb0b58",
+      "bytes": 12544
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/umbilicocaval-cast.10d",
+      "sha256": "0fc44990e3bdca4b22f1e57ee3fa1cc6e2bec6dbff172dfbf91396bedd269e1d",
+      "bytes": 19648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/umbilicocaval-cast-preview/front-view-assumed.png",
+      "sha256": "611f755ae6b8cbe65df04a413935aded942578b00d69a8f567cae348092b4c6e",
+      "bytes": 186664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/umbilicocaval-cast-preview/index.html",
+      "sha256": "e0af5694d8420e4c2af6a15bbaaf72ea579a51c09792203e077b91eecf741a72",
+      "bytes": 960426
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/umbilicocaval-cast-preview/review-receipt.json",
+      "sha256": "7061d8ebb80d5aa8b4c05efbd2abdba82891fa93dadf3abb985565401a5643f1",
+      "bytes": 3776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/umbilicocaval-cast-preview/side-view-assumed.png",
+      "sha256": "5a68fd714a8b4db749bcff0ab0a60e95f1b9bc95d5cc7ba57ac54bb75815e8a9",
+      "bytes": 230141
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/umbilicocaval-cast-preview/three-quarter-view-assumed.png",
+      "sha256": "ed6897399059a8f2289d26af3b0f4a9368e1c6ec1efe0ea341e17850efaf899a",
+      "bytes": 286543
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/controls/four-chamber-foramen-ovale.10d",
+      "sha256": "5a08b1add3f7498423dffcfa9298d27368970120eb17f58b9a7e6fb0d48203aa",
+      "bytes": 38656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/controls/sagittal-ductus-arteriosus-arch.10d",
+      "sha256": "723ca091f6f74d71b0e0ccaab6f6f0f8c9f21c1f87974dc00a3215a9eb7e033f",
+      "bytes": 35328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/stages/ga20-fo-aperture-teaching-cast.10d",
+      "sha256": "3401d0aa462626484751f549d2c2d6fc2ed3f21a8906fc9242aa154e0e3f4498",
+      "bytes": 22912
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/export/stages/ga36-fo-aperture-teaching-cast.10d",
+      "sha256": "b66181fd95d7a248c78c3e43ee406373db96060eb8092f0bbf16e9d11eef4d08",
+      "bytes": 22912
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/four-chamber-foramen-ovale-preview/front-view-assumed.png",
+      "sha256": "2fd56f6a5e3c9b2fc59c2db2e6c94c3311fd3c5c3a84fe0e4d4c2ed0a64c3e13",
+      "bytes": 478478
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/four-chamber-foramen-ovale-preview/index.html",
+      "sha256": "353109b407c11e593527f5e0263b5157370584b46e106505908387a22c315ce5",
+      "bytes": 1401375
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/four-chamber-foramen-ovale-preview/review-receipt.json",
+      "sha256": "86e583e50477638c2259176889060ca0c00fe4c0c30b391c7fcbd33098a03023",
+      "bytes": 3790
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/four-chamber-foramen-ovale-preview/side-view-assumed.png",
+      "sha256": "4f96158fe0131cc8f5d65f9ab7e80a266ccb2e81c1a2f0110a2a20b148ae9add",
+      "bytes": 185937
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/four-chamber-foramen-ovale-preview/three-quarter-view-assumed.png",
+      "sha256": "a64e4e9f88b1f30b8039378d07a923958a23f7766ddfa41ed7f5895d8586f3ea",
+      "bytes": 369600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/sagittal-ductus-arteriosus-arch-preview/front-view-assumed.png",
+      "sha256": "3bc16e0673229a533c03f1f7cd1179f62daf9cfdbda6c7f2232211488ca62bcd",
+      "bytes": 158462
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/sagittal-ductus-arteriosus-arch-preview/index.html",
+      "sha256": "bbf5e611ca11c7817902e33a27cb78f2ab416c5f0e996bf833c99b38c59f3e4a",
+      "bytes": 1185260
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/sagittal-ductus-arteriosus-arch-preview/review-receipt.json",
+      "sha256": "293ebc7c0740b01411bcd6de00e3b358a352516f8c09623c50703b51a56968ef",
+      "bytes": 3796
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/sagittal-ductus-arteriosus-arch-preview/side-view-assumed.png",
+      "sha256": "0b3485761de3a5b8c4af24c321ac4e713fe2ab5146c61d653744a88494ff321c",
+      "bytes": 385772
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/geometry/controls/sagittal-ductus-arteriosus-arch-preview/three-quarter-view-assumed.png",
+      "sha256": "bc9c853dcf6a55d840b67fc4b6241eeab1ebf260d9c112264794e536bee2d7d9",
+      "bytes": 327677
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-arteriosus-aortopulmonary-lumen/padding-probe.json",
+      "sha256": "5fda568b7de49b924d5bc50cbdf0a24948173a6c3406d56c398d25c02fb6f1b4",
+      "bytes": 9572
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-arteriosus-aortopulmonary-lumen/produce.log",
+      "sha256": "110a31af37d4636771851021971db6ce9f8c4b025adfaa35e9320815b711cddb",
+      "bytes": 461
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-arteriosus-aortopulmonary-lumen/source-leaf.hmc",
+      "sha256": "b80f1a1553a5ebebdf939b6691a97cfbc79cc1811ab9684a6d38be12712b964c",
+      "bytes": 1361934
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-arteriosus-aortopulmonary-lumen/source.vibe",
+      "sha256": "75f48349ad468702badce3f1e0c2ee0802f5cb82cd5509ef3abbfaa63ad96af4",
+      "bytes": 206563
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-venosus-umbilical-conduit-lumen/produce.log",
+      "sha256": "65d639e74b22b91421d21965ae1c7e2ab0d8bc9c4e4a04af3f08eb7ba60518ee",
+      "bytes": 441
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-venosus-umbilical-conduit-lumen/source-leaf.hmc",
+      "sha256": "316f5ee0bad895b1e94b271c8b17b26cc4c1c3b4c7fda93bc587dfcb41b1df70",
+      "bytes": 1005566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-venosus-umbilical-conduit-lumen/source.vibe",
+      "sha256": "464000e9cd68d38a9cfc8fa508e9db9c05c95c2d5efcee6ced6ea1c4bd83467e",
+      "bytes": 206548
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/foramen-ovale-interatrial-shunt-lumen/produce.log",
+      "sha256": "8f6097d145e351cdaa16db8b6dfa4368f55f349a0ac0e1396d0c602d5e590b3d",
+      "bytes": 439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/foramen-ovale-interatrial-shunt-lumen/source-leaf.hmc",
+      "sha256": "954db2fdf74a99d13eb6531ae294ce23a628bff4c115605877e4e6476ea4e94d",
+      "bytes": 3824913
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/foramen-ovale-interatrial-shunt-lumen/source.vibe",
+      "sha256": "f48a89d41d144c1e55eed981b5a4983dca62f8457bbbbf67b807979ae80410a6",
+      "bytes": 211078
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/foramen-ovale-interatrial-shunt-lumen/export/foramen-ovale-interatrial-shunt-lumen.10d",
+      "sha256": "e670babe7a78d9ff6955cd55ca44e2bf977a4c947911000da1c8c5c3ef3ac0a9",
+      "bytes": 966720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/foramen-ovale-interatrial-shunt-lumen/export/foramen-ovale-interatrial-shunt-lumen.sdfb",
+      "sha256": "d72de182adb5690764a8de32771796e2af095d11e8d1b540fdc94a2b363ac060",
+      "bytes": 822592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/foramen-ovale-interatrial-shunt-lumen/export/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.10d",
+      "sha256": "bbcb319efdda920366973295a9047788a359b5bf4062ea737075a3219da0dd78",
+      "bytes": 971200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/foramen-ovale-interatrial-shunt-lumen/export/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.sdfb",
+      "sha256": "d72de182adb5690764a8de32771796e2af095d11e8d1b540fdc94a2b363ac060",
+      "bytes": 822592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/foramen-ovale-interatrial-shunt-lumen/export/sections/oblique-foramen-ovale-septal-throat.json",
+      "sha256": "483ed0d2c81432880f3b61b89e339b8fe1e05610bed19b7c008a5f26a6d372fb",
+      "bytes": 1308
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-venosus-umbilical-conduit-lumen/export/ductus-venosus-umbilical-conduit-lumen.10d",
+      "sha256": "b22bfe312b9a2a04964f23cf99aed81814d4151cc9a8b668d479f18b47379f7c",
+      "bytes": 459840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-venosus-umbilical-conduit-lumen/export/ductus-venosus-umbilical-conduit-lumen.sdfb",
+      "sha256": "915737afde65dc89decd28784e59c0ea266e8e9858ad6ff13a74a6837e46bd2d",
+      "bytes": 315712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-venosus-umbilical-conduit-lumen/export/sections/coronal-ductus-venosus.json",
+      "sha256": "3542d122cfaf432015a50f82df12dc3698fab70c332015520577632657412f9f",
+      "bytes": 1291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-arteriosus-aortopulmonary-lumen/export/ductus-arteriosus-aortopulmonary-lumen.10d",
+      "sha256": "05db486c7d93c547b74b9ff82192f15167dfe07d6bdc6cf10f4bf2af47244b99",
+      "bytes": 639552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-arteriosus-aortopulmonary-lumen/export/ductus-arteriosus-aortopulmonary-lumen.sdfb",
+      "sha256": "ebc7378fbd77d924b9389981b0112d4533b0fb55e22e84510f420b6d0a12dc6d",
+      "bytes": 495424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/section-sources/ductus-arteriosus-aortopulmonary-lumen/export/sections/offset-sagittal-ductus-arteriosus-arch.json",
+      "sha256": "1f8f21399d4f68fba8e3ae1b6a4f52a605c288bed826c4aab4825faa0621a826",
+      "bytes": 1299
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/aortopulmonary-cast-preview.log",
+      "sha256": "0c3b418827db3c41b37f6f3c0a894450f3494f1c9a8909fe862c1858b38ac7eb",
+      "bytes": 151
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/umbilicocaval-cast-preview.log",
+      "sha256": "6afb5c1819ab9302ef299f38e7f4ffe4181a3e2bde039f336715786a725ce4d2",
+      "bytes": 150
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/aortopulmonary-cast/front-view-assumed.png",
+      "sha256": "6b8aa3e0c1b5902f75ad2141d4b25591d078738a32930e1d76684a62dc7f3ef7",
+      "bytes": 144293
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/aortopulmonary-cast/index.html",
+      "sha256": "4cfde0738521918d0b00ad97975e7da432fda69b9f49fd1b2df87d91786db881",
+      "bytes": 702704
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/aortopulmonary-cast/review-receipt.json",
+      "sha256": "7b409197c46723666a87ca311184a1b1dd8e391d45439602a2b1912069dd4959",
+      "bytes": 3746
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/aortopulmonary-cast/side-view-assumed.png",
+      "sha256": "74cc63662ddfdb5db61ad9b9b27e99cea87494bf34ec6a438403e57beda471de",
+      "bytes": 197245
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/aortopulmonary-cast/three-quarter-view-assumed.png",
+      "sha256": "7385a3a8c802f7bc88b5d9367271b10dae829224738e1be57c2494422e21de5c",
+      "bytes": 168577
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/four-chamber-foramen-ovale-preview.log",
+      "sha256": "c9f59d46d6f9965095684d4e17dc9b5b6f218df299a16a7919e2113433b7d269",
+      "bytes": 167
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/sagittal-ductus-arteriosus-arch-preview.log",
+      "sha256": "29890f94c5e4d02f3a1b6936e28a75f7a820fb11dbbed4964e76084bd6decd45",
+      "bytes": 172
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga20-fo-aperture-teaching-cast-preview.log",
+      "sha256": "43671239f6361226609e780c25412454dfe04228e076f65aefef7b46ac9206f6",
+      "bytes": 169
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga36-fo-aperture-teaching-cast-preview.log",
+      "sha256": "a3bc258cd5c42b39eb47781121821a81d668b5a4b0d05a4ec25acc89e2cba509",
+      "bytes": 169
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/umbilicocaval-cast/front-view-assumed.png",
+      "sha256": "611f755ae6b8cbe65df04a413935aded942578b00d69a8f567cae348092b4c6e",
+      "bytes": 186664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/umbilicocaval-cast/index.html",
+      "sha256": "13a3422f9f5508b3e97f76d3e18104caf8812f238707a293db01911d581ff55a",
+      "bytes": 960357
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/umbilicocaval-cast/review-receipt.json",
+      "sha256": "8288dd70ba3b4e75e246235dd1c85e4fa205e5d448de993d806343d69f57c8c6",
+      "bytes": 3758
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/umbilicocaval-cast/side-view-assumed.png",
+      "sha256": "5a68fd714a8b4db749bcff0ab0a60e95f1b9bc95d5cc7ba57ac54bb75815e8a9",
+      "bytes": 230141
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/umbilicocaval-cast/three-quarter-view-assumed.png",
+      "sha256": "ed6897399059a8f2289d26af3b0f4a9368e1c6ec1efe0ea341e17850efaf899a",
+      "bytes": 286543
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga20-fo-aperture-teaching-cast/front-view-assumed.png",
+      "sha256": "0914e1dc11fa5d0ddbb1bc3bafb70dacc034207be4ff68a81f97f5826fd143ee",
+      "bytes": 345862
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga20-fo-aperture-teaching-cast/index.html",
+      "sha256": "bbd1129f12581779a507b622383923e434cc169b05cc6049297ce9014febbff6",
+      "bytes": 1036069
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga20-fo-aperture-teaching-cast/review-receipt.json",
+      "sha256": "6935670bcd0caa46f6f92b53995513f548ee2a817c1092a53a4c0c1d9e6d39cb",
+      "bytes": 3781
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga20-fo-aperture-teaching-cast/side-view-assumed.png",
+      "sha256": "4c11cb845b33280a1c63c52d7c773cdfea67b7def0eb3f09384318acd84d7dc7",
+      "bytes": 164611
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga20-fo-aperture-teaching-cast/three-quarter-view-assumed.png",
+      "sha256": "25ed47281ba0814e8bd06c92da721a2fa5bb589bbda4cd130b1b4ef68d5b8ffa",
+      "bytes": 249598
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga36-fo-aperture-teaching-cast/front-view-assumed.png",
+      "sha256": "ba223a07e1abf9d4808a291f60e08ddc9e4ea97d7ada57a21aa5a451995ce769",
+      "bytes": 297341
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga36-fo-aperture-teaching-cast/index.html",
+      "sha256": "240de3cb80dbb62fc31f7bbdb25f7978262abc6189971d511523e55bc30781dc",
+      "bytes": 1037016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga36-fo-aperture-teaching-cast/review-receipt.json",
+      "sha256": "6bcb5e2d5ea437a02832fab0aad00874391b59c34a39a0f124e8d385e5972900",
+      "bytes": 3788
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga36-fo-aperture-teaching-cast/side-view-assumed.png",
+      "sha256": "9e32093ddec9d00290fa243bcada3dcd2d61030234585d6b9421c43c956dbab1",
+      "bytes": 193117
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/stages/ga36-fo-aperture-teaching-cast/three-quarter-view-assumed.png",
+      "sha256": "5e870a75540c1e44e9d83a359e3df0e2dd3f8d6b6dd67c499202d91a38117298",
+      "bytes": 270320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/four-chamber-foramen-ovale/front-view-assumed.png",
+      "sha256": "2fd56f6a5e3c9b2fc59c2db2e6c94c3311fd3c5c3a84fe0e4d4c2ed0a64c3e13",
+      "bytes": 478478
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/four-chamber-foramen-ovale/index.html",
+      "sha256": "ffda49207b44db573a9d67b5767876cf58979cc6d6ac77831f16b07c4e9ed414",
+      "bytes": 1401306
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/four-chamber-foramen-ovale/review-receipt.json",
+      "sha256": "713783e97c0095e2b9cf9b5f1717c69f19119e28a74a990f313226b353604de7",
+      "bytes": 3772
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/four-chamber-foramen-ovale/side-view-assumed.png",
+      "sha256": "4f96158fe0131cc8f5d65f9ab7e80a266ccb2e81c1a2f0110a2a20b148ae9add",
+      "bytes": 185937
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/four-chamber-foramen-ovale/three-quarter-view-assumed.png",
+      "sha256": "a64e4e9f88b1f30b8039378d07a923958a23f7766ddfa41ed7f5895d8586f3ea",
+      "bytes": 369600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/sagittal-ductus-arteriosus-arch/front-view-assumed.png",
+      "sha256": "3bc16e0673229a533c03f1f7cd1179f62daf9cfdbda6c7f2232211488ca62bcd",
+      "bytes": 158462
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/sagittal-ductus-arteriosus-arch/index.html",
+      "sha256": "16dfe9ef9f250b2da11525dcc7a57066985a33e8f376eceaabbc56020e508de2",
+      "bytes": 1185191
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/sagittal-ductus-arteriosus-arch/review-receipt.json",
+      "sha256": "a340866cec7f4d7d772ccc3c263c4b2f459460b6a200f7c691744b5b8f613dfe",
+      "bytes": 3778
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/sagittal-ductus-arteriosus-arch/side-view-assumed.png",
+      "sha256": "0b3485761de3a5b8c4af24c321ac4e713fe2ab5146c61d653744a88494ff321c",
+      "bytes": 385772
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/supplement-preview/controls/sagittal-ductus-arteriosus-arch/three-quarter-view-assumed.png",
+      "sha256": "bc9c853dcf6a55d840b67fc4b6241eeab1ebf260d9c112264794e536bee2d7d9",
+      "bytes": 327677
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/aortopulmonary-cast.10d",
+      "sha256": "78096066a6b3c25890d1cc0fb10b62e1ed3aeff9097e6cef2ec846fee14a44d9",
+      "bytes": 28736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/aortopulmonary-exterior.10d",
+      "sha256": "e1a2fbe580f4174c72b687345bffe9a8f60a703be9c69d23ded0d6e34f54967c",
+      "bytes": 28992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/atrial-cast.10d",
+      "sha256": "5ae20339c89b61866b0704ffaa54fa9044c748a82484e8e1fe2ef56944c20586",
+      "bytes": 22848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/ductus-arteriosus-aortopulmonary-lumen.10d",
+      "sha256": "05db486c7d93c547b74b9ff82192f15167dfe07d6bdc6cf10f4bf2af47244b99",
+      "bytes": 639552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/ductus-arteriosus-aortopulmonary-lumen.sdfb",
+      "sha256": "ebc7378fbd77d924b9389981b0112d4533b0fb55e22e84510f420b6d0a12dc6d",
+      "bytes": 495424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/ductus-venosus-umbilical-conduit-lumen.10d",
+      "sha256": "b22bfe312b9a2a04964f23cf99aed81814d4151cc9a8b668d479f18b47379f7c",
+      "bytes": 459840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/ductus-venosus-umbilical-conduit-lumen.sdfb",
+      "sha256": "915737afde65dc89decd28784e59c0ea266e8e9858ad6ff13a74a6837e46bd2d",
+      "bytes": 315712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/foramen-ovale-interatrial-shunt-lumen.10d",
+      "sha256": "e670babe7a78d9ff6955cd55ca44e2bf977a4c947911000da1c8c5c3ef3ac0a9",
+      "bytes": 966720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/foramen-ovale-interatrial-shunt-lumen.sdfb",
+      "sha256": "d72de182adb5690764a8de32771796e2af095d11e8d1b540fdc94a2b363ac060",
+      "bytes": 822592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/four-chamber-cast.10d",
+      "sha256": "d398a6b4a574bf1a3cc1b8e7f8029ad4ec3785ad17141a2183f290d460e93646",
+      "bytes": 111296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/left-ventricular-cast.10d",
+      "sha256": "127c3890136dff549c05a5b5e6d74ffa3dbfe22febaddcf0120a00c0b3af70c1",
+      "bytes": 14272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "7caa484989e357e3b80fe4a8715d81c8c067c5b1b38c128c4a4fdef23f3f276c",
+      "bytes": 4124
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/right-ventricular-cast.10d",
+      "sha256": "25c03fe02553998650bae3f54c8f4ba24c3cc31578c43c449c9169e95afb0b58",
+      "bytes": 12544
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/species.md",
+      "sha256": "d4c34d895eb40d535c2dd2c418444fe5c4e5e91dd699a516ebf7380cbd5a1dad",
+      "bytes": 2693
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/umbilicocaval-cast.10d",
+      "sha256": "0fc44990e3bdca4b22f1e57ee3fa1cc6e2bec6dbff172dfbf91396bedd269e1d",
+      "bytes": 19648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/authoring/section-source-0.vibe",
+      "sha256": "f48a89d41d144c1e55eed981b5a4983dca62f8457bbbbf67b807979ae80410a6",
+      "bytes": 211078
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/authoring/section-source-1.vibe",
+      "sha256": "75f48349ad468702badce3f1e0c2ee0802f5cb82cd5509ef3abbfaa63ad96af4",
+      "bytes": 206563
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/authoring/section-source-2.vibe",
+      "sha256": "464000e9cd68d38a9cfc8fa508e9db9c05c95c2d5efcee6ced6ea1c4bd83467e",
+      "bytes": 206548
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/authoring/source.vibe",
+      "sha256": "dd23b6bc82ef6e2b36a7b9afdcc222dd1659539c1cfb28251c361a2afe2d6358",
+      "bytes": 248154
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/controls/four-chamber-foramen-ovale.10d",
+      "sha256": "5a08b1add3f7498423dffcfa9298d27368970120eb17f58b9a7e6fb0d48203aa",
+      "bytes": 38656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/controls/sagittal-ductus-arteriosus-arch.10d",
+      "sha256": "723ca091f6f74d71b0e0ccaab6f6f0f8c9f21c1f87974dc00a3215a9eb7e033f",
+      "bytes": 35328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/rights/authorship.n3",
+      "sha256": "9bb850306cc67bffabcc190f90847af6d90185b6f33f87193eea0f2dd0ef3567",
+      "bytes": 638
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/coronal-ductus-venosus.json",
+      "sha256": "3542d122cfaf432015a50f82df12dc3698fab70c332015520577632657412f9f",
+      "bytes": 1291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/oblique-foramen-ovale-septal-throat.json",
+      "sha256": "483ed0d2c81432880f3b61b89e339b8fe1e05610bed19b7c008a5f26a6d372fb",
+      "bytes": 1308
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/sections/offset-sagittal-ductus-arteriosus-arch.json",
+      "sha256": "1f8f21399d4f68fba8e3ae1b6a4f52a605c288bed826c4aab4825faa0621a826",
+      "bytes": 1299
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/semantics/element.n3",
+      "sha256": "5711a4006199484bfaff750f7b08067d82d1d92ebe33fc1215f6107275975d7e",
+      "bytes": 19815
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/semantics/element.q42",
+      "sha256": "764240f65c1227702b3867d1744a62bf88f53058921df968a41a4fd08cd98c0f",
+      "bytes": 11276
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/semantics/element.shacl.ttl",
+      "sha256": "5fbb122293e90f476a6eeb8c27ffac844c336fae5d086bdaa57697cacf13a821",
+      "bytes": 1534
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/semantics/element.shex",
+      "sha256": "cfbe47c7a346941170979764e2c1a14a806a251353c24712d71ff874670acd22",
+      "bytes": 482
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/semantics/human-fetal-ga20-to-ga36-cardiorespiratory-ductus-arteriosus-foramen-ovale-and-umbilical-circulation.q42",
+      "sha256": "2ae95c9e80ca10e208841d7948fe433ab0b5a5c25bd33e38fe34bcfc96e67a5e",
+      "bytes": 11276
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/semantics/partonomy-rules.n3",
+      "sha256": "bf7ef7dc84e39a0767d3fec1923dce92da6c6deaff7758d1ec3a4af0068b33ee",
+      "bytes": 654
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/stages/ga20-fo-aperture-teaching-cast.10d",
+      "sha256": "3401d0aa462626484751f549d2c2d6fc2ed3f21a8906fc9242aa154e0e3f4498",
+      "bytes": 22912
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/export/stages/ga36-fo-aperture-teaching-cast.10d",
+      "sha256": "b66181fd95d7a248c78c3e43ee406373db96060eb8092f0bbf16e9d11eef4d08",
+      "bytes": 22912
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/repack.vibe",
+      "sha256": "9fe8be90e6a427493e3cb34db6e4c17248e7f779085ebed0bfe0c738cbae7a92",
+      "bytes": 4208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/fetal-mid-late-shunts-r2/canonical/repack.log",
+      "sha256": "d5ee554751fafab8273c9b75068df8c5cefefe1dc2923158a17e38acd9f3775f",
+      "bytes": 605
+    }
+  ]
+}
